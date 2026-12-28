@@ -125,3 +125,16 @@ AdaDavidLabs
 Human curiosity meets artificial intelligence.
 
 Built together. Shared with everyone.
+## Project Gallery
+
+### Our Working Prototype
+
+![Working ESP32 Construction Clock](clock-working.jpg)
+
+Our first working animated construction clock.
+
+### ESP32 Hardware
+
+![ESP32 Cheap Yellow Display](esp32-hardware.jpg)
+
+The ESP32-2432S028 circuit board used in our project.
